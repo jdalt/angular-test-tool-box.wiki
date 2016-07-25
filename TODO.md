@@ -3,3 +3,5 @@
 - Resource Fabricators -- I want to create an attenuated FactoryGirl/Fabrication like system for creating basic resource fixtures that can be subjectively overwritten at creation time. Static fixture definitions (possibly with inheritance) will serve as defaults where the important parts can overrode in the test file to maintain locality of important information.
 
 - Tag first release -- there should be a tagged first release so the module can iterated on with semantic versioning or at least some semblance of versioning.
+
+- Consider creating a jasmine matcher or set of matchers for text containment `expect().toContainText('blah')`
